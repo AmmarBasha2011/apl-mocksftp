@@ -1,0 +1,20 @@
+{
+  "name": "mocksftp",
+  "package": "mocksftp",
+  "version": "1.0.0",
+  "title": "مكتبة mocksftp — مكتبة mocksftp للغة APL للغة APL",
+  "description": "مكتبة mocksftp للغة APL. كلمات عربية للغة APL تلف حزمة mocksftp.",
+  "entry": "mocksftp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mocksftp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mocksftp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mocksftp"
+}
